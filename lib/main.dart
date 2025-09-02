@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Andre 2307051019'),
+      home: const MyHomePage(title: 'ANDRE - PRAKMOLA'),
     );
   }
 }
